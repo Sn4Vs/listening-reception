@@ -1,0 +1,26 @@
+audio:
+  device: null  # null = система выберет сама. Для UMC22 потом укажем имя
+  sample_rate: 48000
+  channels: 1
+  chunk_minutes: 5
+  output_dir: "./audio"
+
+whisper:
+  model: "small"  # tiny=быстро плохо, small=средне, medium=хорошо медленно
+  language: "ru"
+  device: "cpu"  # cpu для твоего ПК, на мини-ПК тоже cpu
+
+database:
+  path: "transcripts.db"
+
+web:
+  password: "admin123"  # потом заменишь на сложный
+  port: 8501
+
+# Claude — пока заглушка, заполнишь когда получишь ключ
+claude:
+  api_key: "ЗАГЛУШКА_ВСТАВЬ_КЛЮЧ_СЮДА"
+
+# VK — пока заглушка
+vk:
+  token: "ЗАГЛУШКА_ВСТАВЬ_ТОКЕН_СЮДА"
